@@ -1,16 +1,18 @@
-## Hi there 👋
+# Greetings, I'm PhantomScott 🌱
 
-<!--
-**PhantomScott/PhantomScott** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Creative coder who loves hiking and street photography
 
-Here are some ideas to get you started:
+> Researcher | Rust. Exploring functional programming. 🙌 🌿
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Random fact
+
+- ⚡ I debug better after coffee.
+
+### Tech I use
+
+- TypeScript
+- Swift
+- Java & Kotlin
+- TypeScript & Next.js
+- Bash
+- Python & Django
